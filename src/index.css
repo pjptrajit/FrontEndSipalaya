@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+.dark {
+  --soft-black: #0B0B0B;
+}
